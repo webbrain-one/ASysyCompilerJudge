@@ -1,3 +1,5 @@
+
+
 # ASysyCompilerJudge
 
 **A** **S**ysy Compiler Judge
@@ -151,7 +153,7 @@ By [@**a**p0stader](https://github.com/ap0stader) & [@**s**wkfk](https://github.
    [2] Syntax Analysis
    [3] Semantic Analysis
    [C] Custom
-   Please select the stage_input of your project [1-3 or C] 1
+   Please select the stage of your project [1-3 or C] 1
    >>> Executor is ready!
    
    - Programming language: Java
